@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" width="240" height="260">
+  <!--
+    Ex Animo logo recreation:
+    Left side: wing/feather strokes curving outward
+    Center: treble clef (G-clef)
+    Right side: red half-heart curve
+  -->
+
+  <!-- Wing / feather strokes (left side) -->
+  <!-- Outer feather -->
+  <path d="M88 48 C60 28, 28 32, 16 60 C6 84, 14 120, 30 150 C42 172, 58 190, 72 204 C62 186, 44 162, 34 138 C22 108, 22 72, 50 50 C62 40, 76 42, 88 48Z"
+        fill="#1a1a1a" stroke="none"/>
+  <!-- Second feather -->
+  <path d="M92 56 C68 38, 42 44, 32 66 C22 88, 28 118, 42 146 C52 166, 64 182, 78 198 C66 180, 52 158, 44 136 C34 108, 34 78, 56 58 C68 48, 80 50, 92 56Z"
+        fill="#1a1a1a" stroke="none"/>
+  <!-- Third feather -->
+  <path d="M96 66 C78 52, 56 56, 48 74 C38 94, 44 122, 56 146 C64 162, 74 178, 84 192 C74 176, 64 156, 56 138 C46 114, 46 86, 64 70 C74 62, 86 62, 96 66Z"
+        fill="#1a1a1a" stroke="none"/>
+  <!-- Inner feather -->
+  <path d="M100 78 C86 66, 70 70, 62 84 C54 100, 58 124, 66 144 C72 158, 80 172, 90 186 C82 170, 74 152, 68 136 C60 114, 60 92, 72 80 C80 72, 90 74, 100 78Z"
+        fill="#1a1a1a" stroke="none"/>
+  <!-- Smallest inner feather -->
+  <path d="M104 90 C94 80, 82 84, 76 96 C70 110, 74 130, 80 146 C84 156, 90 168, 96 178 C90 166, 84 150, 80 138 C74 120, 76 102, 86 92 C92 86, 98 86, 104 90Z"
+        fill="#1a1a1a" stroke="none"/>
+
+  <!-- Treble Clef (center) -->
+  <!-- Main S-curve body -->
+  <path d="M118 28
+           C116 42, 114 56, 110 70
+           C106 84, 98 96, 92 108
+           C86 120, 84 134, 90 146
+           C96 158, 110 162, 120 154
+           C130 146, 132 132, 126 122
+           C120 114, 108 114, 104 122
+           C100 130, 104 140, 112 142
+           C118 144, 124 138, 124 132
+           C124 126, 118 122, 114 124"
+        fill="none" stroke="#1a1a1a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Clef stem going up -->
+  <path d="M118 28
+           C122 42, 126 60, 128 78
+           C132 100, 136 120, 136 140
+           C136 160, 128 178, 116 190
+           C108 198, 100 204, 96 212
+           C92 222, 98 234, 108 234
+           C116 234, 120 226, 118 218"
+        fill="none" stroke="#1a1a1a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Clef dot at bottom -->
+  <circle cx="108" cy="232" r="5" fill="#1a1a1a"/>
+  <!-- Small dot on clef -->
+  <circle cx="112" cy="140" r="3" fill="#1a1a1a"/>
+
+  <!-- Red heart half (right side) -->
+  <path d="M128 68
+           C136 48, 158 36, 176 44
+           C194 52, 200 74, 192 96
+           C184 118, 164 144, 140 172
+           C128 186, 118 198, 112 210"
+        fill="none" stroke="#c41e2a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Bottom decorative swirl -->
+  <path d="M80 210 C86 218, 94 224, 104 226"
+        fill="none" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round"/>
+</svg>
